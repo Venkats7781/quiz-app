@@ -1,0 +1,49 @@
+1. Hello World:
+Python
+
+print("Hello, World!")
+2. Adding Two Numbers:
+Python
+
+num1 = 10
+num2 = 25
+sum_of_numbers = num1 + num2
+print(f"The sum of {num1} and {num2} is: {sum_of_numbers}")
+3. Checking if a Number is Even or Odd:
+Python
+
+number = int(input("Enter a number: "))
+if number % 2 == 0:
+    print(f"{number} is an even number.")
+else:
+    print(f"{number} is an odd number.")
+4. Calculating Factorial:
+Python
+
+def factorial(n):
+    if n == 0:
+        return 1
+    else:
+        return n * factorial(n - 1)
+
+num = 5
+print(f"The factorial of {num} is: {factorial(num)}")
+5. Generating Fibonacci Sequence:
+Python
+
+def fibonacci(n):
+    a, b = 0, 1
+    for _ in range(n):
+        print(a, end=" ")
+        a, b = b, a + b
+
+print("Fibonacci sequence up to 10 terms:")
+fibonacci(10)
+6. Swapping Two Variables:
+Python
+
+a = 5
+b = 10
+print(f"Before swapping: a = {a}, b = {b}")
+a, b = b, a  # Pythonic way to swap variables
+print(f"After swapping: a = {a}, b = {b}")
